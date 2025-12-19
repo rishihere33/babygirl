@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    color: #ffffff;
+}
+
+/* ===== Floating Hearts (Luxury, CSS-only) ===== */
+body::before {
+    content: "❤️ 💖 💕 ❤️ 💖 💕";
+    position: fixed;
+    top: -15%;
+    left: 0;
+    width: 100%;
+    font-size: 22px;
+    opacity: 0.15;
+    animation: floatHearts 9s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes floatHearts {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(130vh);
+    }
+}
+
+/* ===== Glass Card ===== */
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 26px;
+    padding: 38px 32px;
+    width: 340px;
+    max-width: 90%;
+    text-align: center;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+    animation: fadeUp 1.2s ease;
+}
+
+/* Fade + Slide animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Headings ===== */
+h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 14px;
+    letter-spacing: 0.3px;
+}
+
+/* ===== Paragraphs ===== */
+p {
+    font-size: 15px;
+    line-height: 1.7;
+    opacity: 0.92;
+}
+
+/* ===== Buttons ===== */
+button {
+    margin-top: 22px;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 32px;
+    font-size: 15px;
+    font-weight: 500;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(255, 75, 43, 0.55);
+}
+
+/* ===== Input (Password Screen) ===== */
+input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    border-radius: 14px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+/* ===== Images ===== */
+.photo {
+    width: 100%;
+    border-radius: 18px;
+    margin: 20px 0;
+}
+
+/* ===== Signature ===== */
+.name {
+    margin-top: 24px;
+    font-size: 16px;
+    font-weight: 500;
+    opacity: 0.85;
+}
+
+/* ===== Mobile polish ===== */
+@media (max-width: 480px) {
+    .card {
+        padding: 32px 24px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}

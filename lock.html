@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Private Access</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h1>Private 🤍</h1>
+
+    <p style="margin-bottom:20px;">
+        This space is meant for<br>
+        someone special.
+    </p>
+
+    <input type="password" id="pass" placeholder="Enter the secret">
+
+    <button onclick="unlock()">Enter</button>
+
+    <p id="error" style="margin-top:15px; color:#ff9aa2;"></p>
+</div>
+
+<script>
+function unlock() {
+    var password = document.getElementById("pass").value;
+
+    if (password === "babygirl") {
+        window.location.href = "index.html";
+    } else {
+        document.getElementById("error").innerText =
+            "That’s not the right one.";
+    }
+}
+</script>
+
+</body>
+</html>
